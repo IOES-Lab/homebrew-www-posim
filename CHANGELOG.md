@@ -3,6 +3,10 @@
 
 ## Unreleased / 미출시
 
+No public changes recorded. / 기록된 공개 변경 사항이 없습니다.
+
+## v0.6.20
+
 - Commit title / 커밋 제목: Document published WWW\-POSIM 0\.6\.19 downloads \[skip ci\]
 - PR title / PR 제목: 공개 문서 이미지와 입출항 도면 배포 복구
 - PR title / PR 제목: v0\.6\.20 설치 임무 원시 관측을 배포와 APT 서명 전에 검증
