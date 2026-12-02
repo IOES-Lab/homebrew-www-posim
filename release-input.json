@@ -1,5 +1,5 @@
 {
-  "tag": "v0.6.19",
+  "tag": "v0.6.20",
   "native_acceptance": {
     "passed": true,
     "tested_archive_sha256": "17914c326524f5a137ddda18b61119b4665cac022deb32ffd2d3780b71209cf5",
@@ -47,18 +47,18 @@
   },
   "dmg_acceptance": {
     "passed": true,
-    "dmg": "WWW-POSIM-0.6.19-macos-arm64.dmg",
-    "sha256": "3e3bc6195a1735c2b12054aae51517fd81a2bbd00c21f1481f03436db77fe6dc",
+    "dmg": "WWW-POSIM-0.6.20-macos-arm64.dmg",
+    "sha256": "527d803f9de2547fdb29d101614eae70ae2f23809fccd1091ca2942a8a10405e",
     "staged_signature_verified": true,
     "mounted_signature_verified": true,
-    "mounted_version": "WWW-POSIM 0.6.19",
-    "app_executable_sha256": "e67927d5d95efbce3cac3d2e5b22fc9d9d4eb7976ea0e39f66da821784ee45b0",
-    "mounted_executable_sha256": "e67927d5d95efbce3cac3d2e5b22fc9d9d4eb7976ea0e39f66da821784ee45b0",
+    "mounted_version": "WWW-POSIM 0.6.20",
+    "app_executable_sha256": "5a32818448394e06dfecde16b2ab11945277717c4efc9131fbc482d285b40edf",
+    "mounted_executable_sha256": "5a32818448394e06dfecde16b2ab11945277717c4efc9131fbc482d285b40edf",
     "mounted_diagnostic": {
       "application": "WWW-POSIM",
       "edition": "release",
       "publishable": true,
-      "version": "0.6.19",
+      "version": "0.6.20",
       "platform": "Darwin",
       "architecture": "arm64",
       "engine_mode": "native-metal",
@@ -74,9 +74,9 @@
     },
     "gui_startup": {
       "passed": true,
-      "version": "0.6.19",
+      "version": "0.6.20",
       "tk": "8.6.13",
-      "tcl_library": "/private/tmp/launcher-validation-q7peejjd/Relocated app \u03a9/WWW-POSIM.app/Contents/Resources/_tcl_data",
+      "tcl_library": "/private/tmp/launcher-validation-um4xpe_d/Relocated app \u03a9/WWW-POSIM.app/Contents/Resources/_tcl_data",
       "window_visible": true,
       "splash_visible": true,
       "native": true,
@@ -99,7 +99,7 @@
       },
       "relocated": true,
       "builder_paths_removed": true,
-      "origin": "/private/tmp/www-posim-dmg-ngg5lepg/WWW-POSIM.app/Contents/MacOS/WWW-POSIM",
+      "origin": "/private/tmp/www-posim-dmg-baw_i24q/WWW-POSIM.app/Contents/MacOS/WWW-POSIM",
       "native_files_checked": 100,
       "relocation_copy_timeout_seconds": 120
     },
@@ -114,159 +114,170 @@
     "sha256": "17914c326524f5a137ddda18b61119b4665cac022deb32ffd2d3780b71209cf5",
     "parts": [
       {
-        "name": "WWW-POSIM-0.6.19-macos-engine.part001",
+        "name": "WWW-POSIM-0.6.20-macos-engine.part001",
         "bytes": 536870912,
         "sha256": "87ea9a4c02b6b26009b42e2b7b7491e3def0f9ea7b83fddea06b82148f0acd42",
-        "url": "https://github.com/IOES-Lab/homebrew-www-posim/releases/download/v0.6.19/WWW-POSIM-0.6.19-macos-engine.part001"
+        "url": "https://github.com/IOES-Lab/homebrew-www-posim/releases/download/v0.6.20/WWW-POSIM-0.6.20-macos-engine.part001"
       },
       {
-        "name": "WWW-POSIM-0.6.19-macos-engine.part002",
+        "name": "WWW-POSIM-0.6.20-macos-engine.part002",
         "bytes": 536870912,
         "sha256": "579cbd9e98e558596495f7d37cc4cdb6789ce10adc5f84a8ff691cb3132fc060",
-        "url": "https://github.com/IOES-Lab/homebrew-www-posim/releases/download/v0.6.19/WWW-POSIM-0.6.19-macos-engine.part002"
+        "url": "https://github.com/IOES-Lab/homebrew-www-posim/releases/download/v0.6.20/WWW-POSIM-0.6.20-macos-engine.part002"
       },
       {
-        "name": "WWW-POSIM-0.6.19-macos-engine.part003",
+        "name": "WWW-POSIM-0.6.20-macos-engine.part003",
         "bytes": 536870912,
         "sha256": "961db1a05d2f7263c08d68e16407bc32ee121106af5b248cd46ede95e88a0ee6",
-        "url": "https://github.com/IOES-Lab/homebrew-www-posim/releases/download/v0.6.19/WWW-POSIM-0.6.19-macos-engine.part003"
+        "url": "https://github.com/IOES-Lab/homebrew-www-posim/releases/download/v0.6.20/WWW-POSIM-0.6.20-macos-engine.part003"
       },
       {
-        "name": "WWW-POSIM-0.6.19-macos-engine.part004",
+        "name": "WWW-POSIM-0.6.20-macos-engine.part004",
         "bytes": 479450878,
         "sha256": "90c8f702831304f853b6cb0de8ed70862ba91c7b3120702b0465ba273f903d6c",
-        "url": "https://github.com/IOES-Lab/homebrew-www-posim/releases/download/v0.6.19/WWW-POSIM-0.6.19-macos-engine.part004"
+        "url": "https://github.com/IOES-Lab/homebrew-www-posim/releases/download/v0.6.20/WWW-POSIM-0.6.20-macos-engine.part004"
       }
     ]
   },
   "assets": [
     {
-      "name": "WWW-POSIM-0.6.19-macos-arm64.dmg",
-      "url": "https://api.wschoi.com:8008/guide/packages/WWW-POSIM-0.6.19-macos-arm64.dmg",
-      "bytes": 579478062,
-      "sha256": "3e3bc6195a1735c2b12054aae51517fd81a2bbd00c21f1481f03436db77fe6dc",
-      "asset_id": 795295127
+      "name": "WWW-POSIM-0.6.20-macos-arm64.dmg",
+      "url": "https://github.com/IOES-Lab/homebrew-www-posim/releases/download/v0.6.20/WWW-POSIM-0.6.20-macos-arm64.dmg",
+      "bytes": 590028250,
+      "sha256": "527d803f9de2547fdb29d101614eae70ae2f23809fccd1091ca2942a8a10405e",
+      "asset_id": 824101241
     },
     {
-      "name": "terrain-0.6.19-new-york-harbour-rc4f5aea5cc6cf439f1a5c556.zip",
-      "url": "https://api.wschoi.com:8008/guide/packages/terrain-0.6.19-new-york-harbour-rc4f5aea5cc6cf439f1a5c556.zip",
-      "bytes": 114337564,
-      "sha256": "24bf88f603a36da8079d3902985cc794a858b2bde11657c69c9e61939c6f1c35",
-      "asset_id": 795314104
-    },
-    {
-      "name": "terrain-0.6.19-kmou-waterfront-rf8bcdd3b78dd1eed12a7af3a.zip",
-      "url": "https://api.wschoi.com:8008/guide/packages/terrain-0.6.19-kmou-waterfront-rf8bcdd3b78dd1eed12a7af3a.zip",
+      "name": "terrain-0.6.20-kmou-waterfront-rf8bcdd3b78dd1eed12a7af3a.zip",
+      "url": "https://github.com/IOES-Lab/homebrew-www-posim/releases/download/v0.6.20/terrain-0.6.20-kmou-waterfront-rf8bcdd3b78dd1eed12a7af3a.zip",
       "bytes": 71075979,
       "sha256": "b8f8efbef97d7c1d560a8072f37518fa5a4b3f22661c77a893bbfd0893a5e6bc",
-      "asset_id": 795321420
+      "asset_id": 824122194
     },
     {
-      "name": "terrain-0.6.19-hong-kong-harbour-r1b4dde9b458e38276605ac6f.zip",
-      "url": "https://api.wschoi.com:8008/guide/packages/terrain-0.6.19-hong-kong-harbour-r1b4dde9b458e38276605ac6f.zip",
+      "name": "WWW-POSIM-0.6.20-macos-arm64-app.zip",
+      "url": "https://github.com/IOES-Lab/homebrew-www-posim/releases/download/v0.6.20/WWW-POSIM-0.6.20-macos-arm64-app.zip",
+      "bytes": 542461497,
+      "sha256": "424c01a9702b4aa33753af86117aa565c76e36571e982c916fdca950b78b0f39",
+      "asset_id": 824128339
+    },
+    {
+      "name": "WWW-POSIM-0.6.20-windows-x64.exe",
+      "bytes": 607085148,
+      "sha256": "4537868f0871c11ed877051cddc7cb0a1af54a9a6de0cf5f428d56ec3bfad6ef",
+      "edition": "release",
+      "publishable": true,
+      "engine_mode": "docker",
+      "native_engine_included": false,
+      "native_engine_download": false,
+      "url": "https://github.com/IOES-Lab/homebrew-www-posim/releases/download/v0.6.20/WWW-POSIM-0.6.20-windows-x64.exe",
+      "asset_id": 824063983
+    },
+    {
+      "name": "terrain-0.6.20-new-york-harbour-rc4f5aea5cc6cf439f1a5c556.zip",
+      "url": "https://github.com/IOES-Lab/homebrew-www-posim/releases/download/v0.6.20/terrain-0.6.20-new-york-harbour-rc4f5aea5cc6cf439f1a5c556.zip",
+      "bytes": 114337564,
+      "sha256": "24bf88f603a36da8079d3902985cc794a858b2bde11657c69c9e61939c6f1c35",
+      "asset_id": 824146936
+    },
+    {
+      "name": "terrain-0.6.20-hong-kong-harbour-r1b4dde9b458e38276605ac6f.zip",
+      "url": "https://github.com/IOES-Lab/homebrew-www-posim/releases/download/v0.6.20/terrain-0.6.20-hong-kong-harbour-r1b4dde9b458e38276605ac6f.zip",
       "bytes": 134755438,
       "sha256": "e4330cad70d5cd4fb30c69a85dd089420fc2f13c620554f837c6efbee9af63e3",
-      "asset_id": 795328547
+      "asset_id": 824152980
     },
     {
-      "name": "WWW-POSIM-0.6.19-macos-arm64-app.zip",
-      "url": "https://api.wschoi.com:8008/guide/packages/WWW-POSIM-0.6.19-macos-arm64-app.zip",
-      "bytes": 498720419,
-      "sha256": "aab202e483f15c12883b92480fa439af58c90d1c8605ce2a6c40092460667e4c",
-      "asset_id": 795335795
+      "name": "www-posim_0.6.20_amd64.deb",
+      "bytes": 445611658,
+      "sha256": "c62716af40085d3c1286c2b8e750d1941073a7d7cfd189015b3bc19255d81cbb",
+      "edition": "release",
+      "publishable": true,
+      "engine_mode": "docker",
+      "native_engine_included": false,
+      "native_engine_download": false,
+      "url": "https://github.com/IOES-Lab/homebrew-www-posim/releases/download/v0.6.20/www-posim_0.6.20_amd64.deb",
+      "asset_id": 824085165
     },
     {
-      "name": "WWW-POSIM-0.6.19-macos-engine.part001",
-      "url": "https://api.wschoi.com:8008/guide/packages/WWW-POSIM-0.6.19-macos-engine.part001",
+      "name": "WWW-POSIM-0.6.20-macos-engine.part001",
+      "url": "https://github.com/IOES-Lab/homebrew-www-posim/releases/download/v0.6.20/WWW-POSIM-0.6.20-macos-engine.part001",
       "bytes": 536870912,
       "sha256": "87ea9a4c02b6b26009b42e2b7b7491e3def0f9ea7b83fddea06b82148f0acd42",
-      "asset_id": 795350591
+      "asset_id": 824161060
     },
     {
-      "name": "WWW-POSIM-0.6.19-macos-engine.part002",
-      "url": "https://api.wschoi.com:8008/guide/packages/WWW-POSIM-0.6.19-macos-engine.part002",
+      "name": "WWW-POSIM-0.6.20-macos-engine.part002",
+      "url": "https://github.com/IOES-Lab/homebrew-www-posim/releases/download/v0.6.20/WWW-POSIM-0.6.20-macos-engine.part002",
       "bytes": 536870912,
       "sha256": "579cbd9e98e558596495f7d37cc4cdb6789ce10adc5f84a8ff691cb3132fc060",
-      "asset_id": 795367629
+      "asset_id": 824178460
     },
     {
-      "name": "WWW-POSIM-0.6.19-macos-engine.part003",
-      "url": "https://api.wschoi.com:8008/guide/packages/WWW-POSIM-0.6.19-macos-engine.part003",
+      "name": "WWW-POSIM-0.6.20-macos-engine.part003",
+      "url": "https://github.com/IOES-Lab/homebrew-www-posim/releases/download/v0.6.20/WWW-POSIM-0.6.20-macos-engine.part003",
       "bytes": 536870912,
       "sha256": "961db1a05d2f7263c08d68e16407bc32ee121106af5b248cd46ede95e88a0ee6",
-      "asset_id": 795384724
+      "asset_id": 824202010
     },
     {
-      "name": "WWW-POSIM-0.6.19-macos-engine.part004",
-      "url": "https://api.wschoi.com:8008/guide/packages/WWW-POSIM-0.6.19-macos-engine.part004",
+      "name": "WWW-POSIM-0.6.20-macos-engine.part004",
+      "url": "https://github.com/IOES-Lab/homebrew-www-posim/releases/download/v0.6.20/WWW-POSIM-0.6.20-macos-engine.part004",
       "bytes": 479450878,
       "sha256": "90c8f702831304f853b6cb0de8ed70862ba91c7b3120702b0465ba273f903d6c",
-      "asset_id": 795401080
-    },
-    {
-      "name": "WWW-POSIM-0.6.19-windows-x64.exe",
-      "bytes": 607030181,
-      "sha256": "f79e8ff2c4126700f01fd5f01dccec52f507079b6b5e49acf03902803b56cc24",
-      "edition": "release",
-      "publishable": true,
-      "engine_mode": "docker",
-      "native_engine_included": false,
-      "native_engine_download": false,
-      "asset_id": 794644472
-    },
-    {
-      "name": "www-posim_0.6.19_amd64.deb",
-      "bytes": 445594846,
-      "sha256": "4672c7dfe82d8ff93fec39f2dae6744aad21c375734848d957c62ad5977f8f21",
-      "edition": "release",
-      "publishable": true,
-      "engine_mode": "docker",
-      "native_engine_included": false,
-      "native_engine_download": false,
-      "asset_id": 794623568
+      "asset_id": 824220833
     },
     {
       "name": "www_posim_ros-0.4.3-py3-none-any.whl",
-      "url": "https://api.wschoi.com:8008/guide/packages/www_posim_ros-0.4.3-py3-none-any.whl",
-      "bytes": 27504,
-      "sha256": "0a935ad5846fb5435a14f21730861201084b8a3666261b1375b58c79a7aedf06",
-      "asset_id": 795412415
+      "url": "https://github.com/IOES-Lab/homebrew-www-posim/releases/download/v0.6.20/www_posim_ros-0.4.3-py3-none-any.whl",
+      "bytes": 27506,
+      "sha256": "cf9f82ce076c53e2e7b9401bdefd677608285570c71c5c8f50103fd945c7c4db",
+      "asset_id": 824234495
     },
     {
       "name": "SHA256SUMS",
-      "url": "https://api.wschoi.com:8008/guide/packages/SHA256SUMS",
-      "bytes": 1297,
-      "sha256": "8fbf47572553a3eff1e8ddca7452bf65ff3ef92a2ca7f201ecb890ea914842b3",
-      "asset_id": 795412698
+      "url": "https://github.com/IOES-Lab/homebrew-www-posim/releases/download/v0.6.20/SHA256SUMS",
+      "bytes": 1395,
+      "sha256": "499ed39918c5ef6b583e8213c0b4180f3890bc36231b365a83ad271a3641423f",
+      "asset_id": 824507859
     },
     {
       "name": "simulator-packages.json",
-      "url": "https://api.wschoi.com:8008/guide/packages/simulator-packages.json",
+      "url": "https://github.com/IOES-Lab/homebrew-www-posim/releases/download/v0.6.20/simulator-packages.json",
       "bytes": 84536,
-      "sha256": "d28acd98d6496ec372d8a95f802f49a15a8c45e58e0a7931c6f8acca2a2ce813",
-      "asset_id": 795413025
+      "sha256": "5aa2ea49e81f5e5a5f2e1f03fc2015f091171ae0aa0abdaa7d65efaa942fc743",
+      "asset_id": 824234898
+    },
+    {
+      "name": "release-installed-missions.json",
+      "url": "https://github.com/IOES-Lab/homebrew-www-posim/releases/download/v0.6.20/release-installed-missions.json",
+      "bytes": 1582,
+      "sha256": "9901887d9a9d96a99235cc9eede653e5fa07a6ffa1ea873966766136105e96a0",
+      "asset_id": 824508211
     }
   ],
-  "source_revision": "07cc78519d7af9d14f279882dbd76bff927d95f4",
-  "draft_release_id": 459036441,
+  "source_revision": "1544c0d3092dd7085c63e57c73d5ec62e78353c0",
+  "posim_revision": "3e00004440522b98c28ccd706237284d70a1aea3",
+  "draft_release_id": 466877694,
   "upload_verification": {
-    "source_revision": "07cc78519d7af9d14f279882dbd76bff927d95f4",
+    "source_revision": "1544c0d3092dd7085c63e57c73d5ec62e78353c0",
     "native_payload_sha256": "17914c326524f5a137ddda18b61119b4665cac022deb32ffd2d3780b71209cf5",
     "asset_ids": [
-      795295127,
-      795314104,
-      795321420,
-      795328547,
-      795335795,
-      795350591,
-      795367629,
-      795384724,
-      795401080,
-      794644472,
-      794623568,
-      795412415,
-      795412698,
-      795413025
+      824101241,
+      824122194,
+      824128339,
+      824063983,
+      824146936,
+      824152980,
+      824085165,
+      824161060,
+      824178460,
+      824202010,
+      824220833,
+      824234495,
+      824507859,
+      824234898,
+      824508211
     ]
   }
 }
