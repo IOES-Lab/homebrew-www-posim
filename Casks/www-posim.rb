@@ -1,8 +1,8 @@
 cask "www-posim" do
-  version "0.6.19"
-  sha256 "3e3bc6195a1735c2b12054aae51517fd81a2bbd00c21f1481f03436db77fe6dc"
+  version "0.6.20"
+  sha256 "527d803f9de2547fdb29d101614eae70ae2f23809fccd1091ca2942a8a10405e"
 
-  url "https://github.com/IOES-Lab/homebrew-www-posim/releases/download/v0.6.19/WWW-POSIM-0.6.19-macos-arm64.dmg"
+  url "https://github.com/IOES-Lab/homebrew-www-posim/releases/download/v0.6.20/WWW-POSIM-0.6.20-macos-arm64.dmg"
   name "WWW-POSIM"
   desc "Ocean robot simulator with native ROS, Gazebo and Metal rendering"
   homepage "https://lab.wschoi.com/"
